@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今天吃什麼？食物轉盤</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>今天吃什麼？</h1>
+        <div class="wheel-container">
+            <canvas id="wheelCanvas" width="500" height="500"></canvas>
+            <div class="arrow"></div>
+        </div>
+        <button id="spinBtn">開始轉動！</button>
+        <div id="result" class="result"></div>
+
+        <div class="controls">
+            <h2>編輯選項</h2>
+            <div class="input-group">
+                <input type="text" id="newItem" placeholder="輸入食物名稱">
+                <button id="addBtn">新增</button>
+            </div>
+            <ul id="itemList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
